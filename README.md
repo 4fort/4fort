@@ -29,7 +29,7 @@
 @ GitHub Stats --------------------------------------------
 . Age: 6 years
 . Repos: 40
-. Commits: 2198
+. Commits: 2141
 . Stars: 62
 ```
 
