@@ -22,14 +22,14 @@
 
 @ Technology ----------------------------------------------
 . Frameworks: NextJS, Django, Vue, Spring
-. Languages: TypeScript, CSS, PHP, Swift, 
+. Languages: TypeScript, CSS, Swift, PHP, 
              JavaScript, SCSS, Shell, HTML, Java, Blade
 . Learning: ThreeJS, Shaders
 
 @ GitHub Stats --------------------------------------------
 . Age: 6 years
 . Repos: 41
-. Commits: 2174
+. Commits: 2188
 . Stars: 63
 ```
 
